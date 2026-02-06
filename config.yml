@@ -1,0 +1,25 @@
+# Apito Scheduler Plugin Configuration
+plugin:
+  id: "hc-scheduler-plugin"
+  language: "go"
+  title: "Apito Task Scheduler Plugin"
+  icon: "https://raw.githubusercontent.com/apito-io/hc-scheduler-plugin/main/logo.png"
+  description: "Cron jobs and scheduled task execution"
+  type: "system"
+  role: ""
+  enable: true
+  debug: false
+  version: "1.0.0"
+  author: "Apito"
+  repository_url: "https://github.com/apito-io/hc-scheduler-plugin"
+  branch: "main"
+  graphql_schema_config:
+    queries: []
+    mutations: []
+  rest_api_config: []
+  binary_path: "hc-scheduler-plugin"
+  handshake_config:
+    protocol_version: 1
+    magic_cookie_key: "APITO_PLUGIN"
+    magic_cookie_value: "apito_plugin_magic_cookie_v1"
+  env_vars: []
